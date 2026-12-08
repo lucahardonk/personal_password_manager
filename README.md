@@ -2,7 +2,6 @@
 
 A two-board Arduino prototype that stores credentials locally and types a selected username or password into a computer as USB keyboard input.
 
-[Watch the project demo](https://youtu.be/ZBcULP91dFY)
 
 ![Project poster](project_poster.png) 
 
