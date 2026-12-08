@@ -6,6 +6,8 @@ A two-board Arduino prototype that stores credentials locally and types a select
 
 ![Project poster](project_poster.png) 
 
+[Watch the project demo](https://youtu.be/ZBcULP91dFY)
+
 I built this project for the final exam of **Embedded Software for the Internet of Things** at the **University of Trento**. The goal was to bring together persistent storage, a physical user interface, fingerprint sensing, and USB keyboard output in one embedded system. Despite the course name, the implemented workflow is local: it does not require a network connection or a cloud service.
 
 ## What it does
